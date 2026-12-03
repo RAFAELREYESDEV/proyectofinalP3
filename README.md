@@ -10,6 +10,10 @@ Aplicación móvil desarrollada en Flutter conectada en tiempo real a la API de 
 - **Buscador:** Búsqueda en vivo de películas en TMDB mediante `SearchDelegate`.
 - **Equipo:** Pantalla informativa con la ficha técnica del proyecto y sus integrantes (`CircleAvatar`).
 
+## Descarga del APK (Android)
+
+- [Descargar CineWave.apk](apk/CineWave.apk)
+
 ## Dependencias principales
 
 - `material_ui`
